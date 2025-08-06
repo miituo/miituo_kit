@@ -16,9 +16,9 @@ public enum Environment {
     public var url: String {
         switch self {
         case .development:
-            return "https://apidev2019.miituo.com/api/"
+            return "https://apidev.miituo.com/api/"
         case .qa:
-            return "https://apiqas2019.miituo.com/api/"
+            return "https://apiqas.miituo.com/api/"
         case .production:
             return "https://api.miituo.com/api/"
         }
@@ -27,9 +27,9 @@ public enum Environment {
     public var pathWebSite: String {
         switch self {
         case .development:
-            return "https://websitedev2019.miituo.com/"
+            return "https://websitedev.miituo.com/"
         case .qa:
-            return "https://websiteqas2019.miituo.com/"
+            return "https://websiteqas.miituo.com/"
         case .production:
             return "https://www.miituo.com/"
         }
